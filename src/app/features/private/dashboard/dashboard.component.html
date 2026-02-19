@@ -1,0 +1,129 @@
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <i class="bi bi-hospital"></i> Gestion RV Médicaux
+    </a>
+
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" routerLink="/dash">Tableau de bord</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/patient">Nouveau Patient</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/drv">Demander RV</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/mes-demandes">Mes Demandes</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/mes-rv">Mes RV</a>
+        </li>
+      </ul>
+
+      <div class="dropdown">
+        <button class="btn btn-light dropdown-toggle" data-bs-toggle="dropdown">
+          <i class="bi bi-person-circle"></i> Patient
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Profil</a></li>
+          <li><a class="dropdown-item" href="#">Déconnexion</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- CONTENU -->
+<div class="container-fluid mt-4">
+
+  <h2 class="mb-4">Tableau de bord</h2>
+
+  <!-- STATS -->
+  <div class="row g-4 mb-4">
+
+    <!-- Demandes -->
+    <div class="col-md-3">
+      <div class="card shadow-sm p-3">
+        <h6>Demandes RV</h6>
+        <h3>5</h3>
+        <small class="text-muted">2 en attente</small>
+      </div>
+    </div>
+
+    <!-- Acceptés -->
+    <div class="col-md-3">
+      <div class="card shadow-sm p-3">
+        <h6>RV Acceptés</h6>
+        <h3 class="text-success">3</h3>
+        <small class="text-muted">Confirmés</small>
+      </div>
+    </div>
+
+    <!-- Réalisés -->
+    <div class="col-md-3">
+      <div class="card shadow-sm p-3">
+        <h6>RV Réalisés</h6>
+        <h3 class="text-info">12</h3>
+        <small class="text-muted">Complétés</small>
+      </div>
+    </div>
+
+    <!-- Annulés -->
+    <div class="col-md-3">
+      <div class="card shadow-sm p-3">
+        <h6>RV Annulés</h6>
+        <h3 class="text-danger">1</h3>
+        <small class="text-muted">Annulés</small>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BAS DU DASHBOARD -->
+  <div class="row">
+
+    <!-- Prochain RV -->
+    <div class="col-md-6">
+      <div class="card shadow">
+        <div class="card-header bg-primary text-white">
+          <i class="bi bi-calendar-event"></i> Prochain RV
+        </div>
+        <div class="card-body">
+          <div class="appointment-item">
+            <h6>Cardiologue</h6>
+            <p class="mb-1">Dr Jean Dupont</p>
+            <small class="text-muted">
+              <i class="bi bi-clock"></i> 25 Jan - 14:30 - Confirmé
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Actions rapides -->
+    <div class="col-md-6">
+      <div class="card shadow">
+        <div class="card-header bg-success text-white">
+          <i class="bi bi-lightning"></i> Actions Rapides
+        </div>
+        <div class="card-body d-grid gap-3">
+          <button class="btn btn-outline-primary">
+            <i class="bi bi-plus-circle"></i> Nouvelle Demande RV
+          </button>
+          <button class="btn btn-outline-primary">
+            <i class="bi bi-person-plus"></i> Créer un Patient
+          </button>
+          <button class="btn btn-outline-primary">
+            <i class="bi bi-people"></i> Voir mes Patients
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
